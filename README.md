@@ -1,5 +1,4 @@
 # jmaygarden.com
-(Fork of) The default Gatsby starter, with CSS & inline styles removed in favor of Tachyons.
 
-For an overview of the project structure please refer to the [Gatsby documentation - Building with Components](https://www.gatsbyjs.org/docs/building-with-components/)
-
+Personal home page. Plain HTML and CSS, no build step or dependencies.
+Edit `index.html` and `style.css`; served by GitHub Pages (see `CNAME`).

@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  padding: 0 1rem;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #555;
+  line-height: 1.5;
+}
+header { text-align: center; }
+h1 { margin: 2rem 0 1rem; }
+h1 img { max-width: 100%; height: auto; }
+nav { white-space: nowrap; }
+nav a { display: inline-block; width: 2rem; margin: 0 0.5rem; color: #555; }
+nav a:hover, nav a:focus { opacity: 0.5; }
+nav svg { fill: currentColor; display: block; }
+main { max-width: 30em; margin: 2rem auto; }
